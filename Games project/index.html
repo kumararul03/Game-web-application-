@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="game-wrapper">
+        <div class="game-header">
+            <div class="icon">🎯</div>
+            <h1>Number Guessing Game</h1>
+        </div>
+
+        <div class="game-card">
+            <div class="stats-row">
+                <div class="stat-box">
+                    <div class="stat-label">Attempts</div>
+                    <div class="stat-number" id="attempts">0</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-label">Remaining</div>
+                    <div class="stat-number" id="remaining">10</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-label">Best Score</div>
+                    <div class="stat-number" id="bestScore">—</div>
+                </div>
+            </div>
+
+            <div class="input-row">
+                <input type="number" id="guessInput" placeholder="1-100" min="1" max="100" />
+                <button id="guessBtn" onclick="checkGuess()">GUESS</button>
+            </div>
+
+            <div class="hint-box" id="hintBox">
+                <p id="hintText"><span class="hint-icon">💡</span> Enter a number to start!</p>
+            </div>
+
+            <div class="history-section">
+                <h4>📝 Guess History</h4>
+                <div class="history-list" id="historyList"></div>
+            </div>
+        </div>
+
+        <button class="new-game-btn" onclick="resetGame()">🔄 New Game</button>
+
+        <div class="overlay" id="overlay" style="display:none;">
+            <div class="popup">
+                <div class="popup-icon" id="popupIcon">🎉</div>
+                <h2 id="popupTitle">You Won!</h2>
+                <p id="popupMessage"></p>
+                <button class="popup-btn" onclick="resetGame()">Play Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
