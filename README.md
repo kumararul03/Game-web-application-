@@ -1,2 +1,2 @@
-# Game-web-application-
+# Web-application-game
 Number guessing game 
